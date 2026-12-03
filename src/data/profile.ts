@@ -1,0 +1,17 @@
+export const profile = {
+  name: 'Aissa Dahmani',
+  handle: 'iKaelx',
+  instagram: '@techwithaissa',
+  title: 'AI & Software Developer',
+  education: '',
+  tagline: 'Build it. Test it. Ship it.',
+  shortBio: 'AI engineer and software developer turning ideas into working intelligent systems.',
+  bio: 'AI engineer and software developer turning ideas into working intelligent systems. I build practical AI tools, backend services, and applications with a focus on clear architecture and reliable results.',
+  github: 'https://github.com/iKaelx',
+  linkedin: 'https://www.linkedin.com/in/aissa-dahmani-the-genius/',
+  instagramUrl: 'https://instagram.com/techwithaissa',
+  email: 'TODO_EMAIL',
+  cvUrl: 'TODO_CV_URL',
+  location: 'Algeria',
+  githubFallback: { repos: 12, followers: 48, stars: 31 },
+}
